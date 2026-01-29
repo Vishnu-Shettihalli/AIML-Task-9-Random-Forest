@@ -15,6 +15,7 @@ A baseline Logistic Regression model was first trained for comparison, followed 
   - `Class = 0` → Non-Fraud  
   - `Class = 1` → Fraud  
 - The dataset is extremely imbalanced, with fraudulent transactions forming a very small percentage of the total data.
+- Dataset excluded due to size constraints; available on Kaggle.
 
 ---
 
