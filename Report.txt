@@ -1,0 +1,15 @@
+Credit Card Fraud Detection – Task 9 Report
+
+In this task, I worked on building a machine learning model to detect fraudulent credit card transactions, with a focus on handling highly imbalanced data and understanding ensemble learning techniques.
+
+I began by loading and exploring the dataset to understand its structure and class distribution. During this step, I observed that fraudulent transactions represent only a very small fraction of the total data. This helped me understand why accuracy is a misleading metric for fraud detection, as a model can achieve high accuracy by predicting all transactions as non-fraud. Because of this, I decided to evaluate models using precision, recall, and F1-score instead.
+
+After exploring the data, I prepared it for modeling by separating the feature set and the target variable. I ensured that no non-useful identifiers were included and that the data was structured correctly for training. I then performed a stratified train-test split so that the proportion of fraud and non-fraud transactions remained consistent in both the training and testing datasets. This step was important to ensure that model evaluation reflected real-world conditions.
+
+To establish a baseline for comparison, I trained a Logistic Regression model. This model provided a simple and interpretable reference point, but it struggled to identify fraudulent transactions due to the severe class imbalance. The results highlighted the limitations of linear models in fraud detection problems and reinforced the need for a more powerful approach.
+
+I then trained a Random Forest model as the main solution for this task. By combining multiple decision trees, the Random Forest model was able to capture complex, non-linear patterns in the data. When evaluated using precision, recall, and F1-score, the Random Forest model showed a clear improvement in detecting fraudulent transactions compared to the baseline Logistic Regression model.
+
+To better understand how the Random Forest model makes predictions, I analyzed feature importances. This allowed me to identify which anonymized transaction features contributed most to fraud detection, improving the interpretability of the model despite the use of transformed features.
+
+Finally, I saved the trained Random Forest model using Joblib so that it can be reused in the future without retraining. Through this task, I learned the importance of proper evaluation metrics for imbalanced datasets, the value of baseline comparisons, and how ensemble learning techniques like Random Forest can significantly improve fraud detection performance.

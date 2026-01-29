@@ -1,0 +1,31 @@
+Logistic Regression Baseline Model
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.82      0.71      0.77        98
+
+    accuracy                           1.00     56962
+   macro avg       0.91      0.86      0.88     56962
+weighted avg       1.00      1.00      1.00     56962
+
+
+Random Forest Model
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.94      0.82      0.87        98
+
+    accuracy                           1.00     56962
+   macro avg       0.97      0.91      0.94     56962
+weighted avg       1.00      1.00      1.00     56962
+
+
+Random Forest Model
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.94      0.82      0.87        98
+
+    accuracy                           1.00     56962
+   macro avg       0.97      0.91      0.94     56962
+weighted avg       1.00      1.00      1.00     56962
